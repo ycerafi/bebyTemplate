@@ -1,0 +1,12 @@
+﻿[build]
+# Keep the wasm bundle name stable.
+public_url = "./"
+
+[serve]
+port = 8080
+open = false
+
+# Copy the assets directory into the dist output.
+[[copy-dir]]
+source = "assets"
+dest = "assets"

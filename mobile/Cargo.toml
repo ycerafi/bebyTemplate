@@ -1,0 +1,25 @@
+﻿[package]
+name = "beby_template_mobile"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "beby_template_mobile"
+crate-type = ["cdylib"]
+
+[dependencies]
+beby_template = { path = ".." }
+bevy = { version = "0.15", default-features = true, features = ["mp3", "wav"] }
+
+[package.metadata.android]
+package = "com.example.bebytemplate"
+build_targets = ["aarch64-linux-android"]
+assets = "../assets"
+
+[package.metadata.android.sdk]
+min_sdk_version = 23
+target_sdk_version = 34
+
+[package.metadata.android.application]
+label = "BebyTemplate"
